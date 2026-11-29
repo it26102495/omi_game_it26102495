@@ -7,6 +7,8 @@ int main(void)
 {
 	int select,i;
 	card deck[32];
+	card player[4][8];
+	char trump[10];
 	srand(time(NULL));
 	do
 	{
@@ -16,11 +18,22 @@ int main(void)
 			printf("\n   Lets Start The Game !!   \n");
 			initializing_card_deck(deck);
 			shuffling_card_deck(deck);
+			distributing_card(deck,player);
 			printf("\n   Initialize The Decks     \n");
-			for(i=0;i<32;i++)
+			printf("\n   Cards Distributed ..     \n");
+			printf("     PLAYER 1\n");
+			for(i=0;i<4;i++)
 			{
-				printf("%s %s\n",deck[i].suit,deck[i].rank);
+				printf("%s %s\n",player[0][i].suit,player[0][i].rank);
 			}
+			trump_selection(trump);
+			distributing_remaining_card(deck,player);
+			printf("\n      total cards in your hand     \n");
+			for(i=0;i<8;i++)
+			{
+				printf("%s %s\n",player[0][i].suit,player[0][i].rank);
+			}
+
 		}
 		else if(select == 2 )
 		{
