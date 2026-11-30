@@ -3,17 +3,18 @@
 #include<stdlib.h>
 #include "menu.h"
 #include "card.h"
+#include "player.h"
 int main(void)
 {
-	int select,i;
+	int select,options,card_remain;
 	card deck[32];
 	card player[4][8];
 	char trump[10];
 	srand(time(NULL));
 	do
 	{
-		select = main_menu();
-		if(select == 1)
+		options = main_menu();
+		if(options == 1)
 		{
 			printf("\n   Lets Start The Game !!   \n");
 			initializing_card_deck(deck);
@@ -22,24 +23,28 @@ int main(void)
 			printf("\n   Initialize The Decks     \n");
 			printf("\n   Cards Distributed ..     \n");
 			printf("     PLAYER 1\n");
-			for(i=0;i<4;i++)
-			{
-				printf("%s %s\n",player[0][i].suit,player[0][i].rank);
-			}
+			display_first_four_card(player);
 			trump_selection(trump);
 			distributing_remaining_card(deck,player);
 			printf("\n      total cards in your hand     \n");
-			for(i=0;i<8;i++)
+			card_remain = 8;
+			while(card_remain > 0)
 			{
-				printf("%s %s\n",player[0][i].suit,player[0][i].rank);
+				printf("\n Your total cards in your hand: %d \n",card_remain);
+				display_player_card(player,card_remain);
+			        printf("\n      SELECT THE CARD              \n");
+			        select = user_card_selection(player,card_remain);
+			        printf("\n      BALANCE IN YOUR HAND         \n");
+            			user_card_remove_after_selection(player,select,card_remain);
+				card_remain = card_remain - 1;
+				
 			}
-
 		}
-		else if(select == 2 )
+		else if(options == 2 )
 		{
 			instruction();
 		}
-		else if (select == 3)
+		else if(options == 3)
 		{
 			printf("\n   see you my friend   \n");
 		}
@@ -47,7 +52,7 @@ int main(void)
 		{
 			printf("\n   Error !!  you typed wrong number, try again   \n");
 		}
-	}while(select != 3);
+	}while(options != 3);
 	return 0;
 }
 

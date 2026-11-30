@@ -10,5 +10,6 @@ void shuffling_card_deck(card deck[]);
 void distributing_card(card deck[],card player[4][8]);
 void trump_selection(char trump[]);
 void distributing_remaining_card(card deck[],card player[4][8]);
+
 #endif
 

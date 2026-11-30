@@ -43,6 +43,7 @@ void distributing_card(card deck[],card player[4][8])
 		}
 	}
 }
+
 void trump_selection(char trump[])
 {
 	int select;
@@ -55,7 +56,9 @@ void trump_selection(char trump[])
 	{
 		printf("Enter 1-4 to select your trump : ");
 		scanf("%d",&select);
+
 	}while(select > 4 || select < 1); //this loop is created to repeat until the player use the correct number to select the trump//
+	
 	if(select == 1)
 	{
 		strcpy(trump,"Hearts");
@@ -86,4 +89,5 @@ void distributing_remaining_card(card deck[],card player[4][8])
 		}
 	}
 }
+
 
