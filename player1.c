@@ -1,8 +1,8 @@
 #include<stdio.h>
 #include<string.h>
-#include "player.h"
+#include "player1.h"
 
-void display_first_four_card(card player[4][8])
+void display_player1_first_four_card(card player[4][8])
 {
 	int i;
 	for(i=0;i<4;i++)
@@ -10,7 +10,7 @@ void display_first_four_card(card player[4][8])
 		printf("%d. %s %s\n" ,i+1, player[0][i].suit,player[0][i].rank);
 	}
 }
-void display_player_card(card player[4][8],int card_remain)
+void display_player1_card(card player[4][8],int card_remain)
 {
 	int i;
 	for(i=0;i < card_remain;i++)
@@ -18,7 +18,7 @@ void display_player_card(card player[4][8],int card_remain)
 		printf("%d. %s %s\n",i+1, player[0][i].suit,player[0][i].rank);
 	}
 }
-int  user_card_selection(card player[4][8],int card_remain)
+int  player1_card_selection(card player[4][8],int card_remain)
 {
 	int select;
 	do
@@ -29,7 +29,7 @@ int  user_card_selection(card player[4][8],int card_remain)
 	printf("selected card : %s %s\n",player[0][select - 1].suit,player[0][select - 1].rank);
 	return select;
 }
-void  user_card_remove_after_selection(card player[4][8],int select,int card_remain)
+void  player1_card_remove_after_selection(card player[4][8],int select,int card_remain)
 {
 	int i;
 	for(i=select-1;i < card_remain-1;i++)
