@@ -89,5 +89,46 @@ void distributing_remaining_card(card deck[],card player[4][8])
 		}
 	}
 }
+int convert_rank_to_value(char rank[])
+{
+	if(strcmp(rank,"Seven") == 0)
+	{
+		return 7;
+	}
+	else if(strcmp(rank,"Eight") == 0)
+	{
+		return 8;
+	}
+	else if(strcmp(rank,"Nine") == 0)
+	{
+		return 9;
+	}
+	else if(strcmp(rank,"Ten") == 0)
+	{
+		return 10;
+	}
+	else if(strcmp(rank,"Jack") == 0)
+	{
+		return 11;
+	}
+	else if(strcmp(rank,"Queen") == 0)
+	{
+		return 12;
+	}
+	else if(strcmp(rank,"King") == 0)
+	{
+		return 13;
+	}
+	else if(strcmp(rank,"Ace") == 0)
+	{
+		return 14;
+	}
+	else 
+	{
+		return 0;
+	}
+}
+
+
 
 
