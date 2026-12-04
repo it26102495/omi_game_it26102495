@@ -128,6 +128,39 @@ int convert_rank_to_value(char rank[])
 		return 0;
 	}
 }
+int check_leading_suit(card player[4][8],int current_player,int card_remain,char leading_suit[])
+{
+	for(int i = 0; i < card_remain ; i++ )
+	{
+		if(strcmp(player[current_player - 1][i].suit, leading_suit) == 0)
+		{
+			return 1 ;
+		}
+	}
+
+	return 0;
+
+}
+int automative_card_selection(card player[4][8],int current_player,int card_remain,char leading_suit[],int round)
+{
+	if(round == 0)
+	{
+		return 1;
+	}
+	for(int i=0; i < card_remain ; i++)
+	{
+		if(strcmp(player[current_player - 1][i].suit,leading_suit) == 0)
+		{
+			return i+1;
+		}
+	}
+
+	return 1 ;
+}
+
+ 
+
+
 
 
 

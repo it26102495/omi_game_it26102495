@@ -22,6 +22,8 @@ int main(void)
 	int current_player;
 	int team1_tricks;
 	int team2_tricks;
+	int trump_selecting_player;
+	int trump_selecting_team;
 	int team1_points = 0;
 	int team2_points = 0;
 	int draw = 0;
@@ -34,28 +36,65 @@ int main(void)
 		if(options == 1)
 		{
 			printf("\n   Lets Start The Game !!   \n");
-			initializing_card_deck(deck);
-			shuffling_card_deck(deck);
-			distributing_card(deck,player);
-			printf("\n   Initialize The Decks     \n");
-			printf("\n   Cards Distributed ..     \n");
-			printf("     PLAYER 1\n");
-			display_player1_first_four_card(player);
-			printf("     PLAYER 2\n");
-			display_player2_first_four_card(player);
-			printf("     PLAYER 3\n");
-			display_player3_first_four_card(player);
-			printf("     PLAYER 4\n");
-			display_player4_first_four_card(player);
-			trump_selection(trump);
-			distributing_remaining_card(deck,player);
-			printf("\n      total cards in your hand     \n");
-			card_remain = 8;
-			leading_player = 1;
-			team1_tricks = 0;
-			team2_tricks = 0;
+			trump_selecting_player = 1 ;
+			while(team1_points < 10 && team2_points < 10)
+			{
+
+			
+				initializing_card_deck(deck);
+		
+				shuffling_card_deck(deck);
+			
+				distributing_card(deck,player);
+			
+				printf("\n   Initialize The Decks     \n");
+				printf("\n   Cards Distributed ..     \n");
+		
+				printf("     PLAYER 1\n");
+		
+				display_player1_first_four_card(player);
+
+				if(trump_selecting_player == 1 || trump_selecting_player == 3)
+				{
+					trump_selecting_team = 1;
+				}
+				else
+				{
+					trump_selecting_team = 2;
+				}
+				printf("\n Team %d selects the trump \n", trump_selecting_team);
+				printf("\n PLayer %d selects the trump\n" , trump_selecting_player);
+	
+				if( trump_selecting_player == 1 )
+				{
+					trump_selection(trump);
+				}
+				else
+				{
+					strcpy(trump,player[trump_selecting_player - 1][0].suit);
+					printf("\n Player %d selected %s as the trump\n",trump_selecting_player,trump);
+
+				}
+		
+				distributing_remaining_card(deck,player);
+		
+				printf("\n      total cards in your hand     \n");
+		
+				card_remain = 8;
+		
+				leading_player = trump_selecting_player;
+		
+				team1_tricks = 0;
+		
+				team2_tricks = 0;
+			
+		
 			while(card_remain > 0)
 			{
+				printf("\n........................................\n");
+				printf(".             TRICKS %d OF 8            .   \n", 9 - card_remain);
+				printf(".             TRUMP : %s           .   \n", trump);
+				printf("........................................\n");
 				highest_trump_value = 0;
                                 winning_players_number = 0;
 				current_player = leading_player;
@@ -69,7 +108,24 @@ int main(void)
 			                 	printf("\n Your total cards in your hand: %d \n",card_remain);
 			                 	display_player1_card(player,card_remain);
 			                        printf("\n      SELECT THE CARD              \n");
-			                        select = player1_card_selection(player,card_remain);
+			                        do
+						{
+							select = player1_card_selection(player,card_remain);
+
+							if(round == 0)
+							{
+								break;
+							}
+							if(check_leading_suit(player,current_player,card_remain,leading_suit) == 0)
+							{
+								break;
+							}
+							if(strcmp(player[0][select - 1].suit,leading_suit) == 0)
+							{
+								break;
+							}
+							printf("\n Invalid Card! You must follow the leading suit : %s\n",leading_suit);
+						}while(1);
 		                 		played_card[0] = player[0][select - 1];
 			                        printf("\n      BALANCE IN YOUR HAND         \n");
             		                 	player1_card_remove_after_selection(player,select,card_remain);
@@ -78,28 +134,33 @@ int main(void)
 					{
 
 			                	printf("        PLAYER 2 TURN \n");
-			                    	display_player2_card(player,card_remain);
-			                 	select = player2_card_selection(player,card_remain);
+			                 	select = automative_card_selection(player,current_player,card_remain,leading_suit,round);
 			                  	played_card[1] = player[1][select - 1];
+						printf("\n Player 2 played : %s %s \n",played_card[1].suit,played_card[1].rank);
 			                	player2_card_remove_after_selection(player,select,card_remain);
 					}
 					else if(current_player == 3)
 					{
 
 				                printf("        PLAYER 3 TURN \n");
-			                	display_player3_card(player,card_remain);
-				                select = player3_card_selection(player,card_remain);
+				                select = automative_card_selection(player,current_player,card_remain,leading_suit,round);
 		                  		played_card[2] = player[2][select -1];
+						printf("\n Player 3 played : %s %s \n",played_card[2].suit,played_card[2].rank);
 			                 	player3_card_remove_after_selection(player,select,card_remain);
 					}
 					else if (current_player == 4)
 					{
 
 		                      		printf("        PLAYER 4 TURN \n");
-			                	display_player4_card(player,card_remain);
-			                 	select = player4_card_selection(player,card_remain);
+			                 	select = automative_card_selection(player,current_player,card_remain,leading_suit,round);
 				                played_card[3] = player[3][select-1];
+						printf("\n Player 4 played : %s %s \n",played_card[3].suit,played_card[3].rank);
 			                	player4_card_remove_after_selection(player,select,card_remain);
+					}
+					if (round == 0)
+					{
+						strcpy(leading_suit,played_card[current_player - 1].suit);
+						printf("\n Leading suit is : %s\n",leading_suit);
 					}
 					current_player = current_player + 1;
 					if(current_player > 4 )
@@ -108,13 +169,11 @@ int main(void)
 					}
 
 				}
-				strcpy(leading_suit,played_card[leading_player - 1].suit);
 				printf("      CARDS PLAYED IN THIS TRICK\n   ");
 				for(int i=0;i<4;i++)
 				{
 					printf("\nPlayer%d :%s %s\n",i+1,played_card[i].suit,played_card[i].rank);
 					played_card_value[i] = convert_rank_to_value(played_card[i].rank);
-					printf("card value: %d\n",played_card_value[i]);
 					if(strcmp(played_card[i].suit,trump) == 0 )
 					{
 						trump_card_value[i] = 1;
@@ -123,7 +182,6 @@ int main(void)
 					{
 						trump_card_value[i] = 0;
 					}
-					printf("trump value: %d\n",trump_card_value[i]);
 				}
 				
 				for(int i=0;i<4;i++)
@@ -177,16 +235,31 @@ int main(void)
 				team1_points = team1_points + 2 ;
 				draw = 0;
 			}
+			else if (trump_selecting_team == 1)
+			{
+				team1_points = team1_points + 1 ;
+			}
 			else
 			{
-				team1_points = team1_points + 1;
+				team1_points = team1_points + 2 ;
 			}
 		}
 		else if(team2_tricks > team1_tricks)
 		{
 			printf("\n TEAM TWO WINS THE DEAL !!!\n");
-			team2_points = team2_points + 2 ;
-			draw = 0 ;
+			if(draw == 1)
+			{
+				team2_points = team2_points + 2 ;
+			        draw = 0 ;
+			}
+			else if(trump_selecting_team == 2)
+			{
+				team2_points = team2_points + 1;
+			}
+			else
+			{
+				team2_points = team2_points + 2;
+			}
 		}
 		else
 		{
@@ -197,6 +270,15 @@ int main(void)
 		printf("\n     GAME SCORES    \n");
 		printf("Team 1 points : %d\n",team1_points);
 		printf("Team 2 points : %d\n",team2_points);
+
+		trump_selecting_player = trump_selecting_player + 1 ;
+	        if(trump_selecting_player > 4)
+		{
+			trump_selecting_player = 1 ;
+
+		}
+
+		}
 	
 		if(team1_points >= 10)
 		{
