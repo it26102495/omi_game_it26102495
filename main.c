@@ -24,23 +24,35 @@ int main(void)
 	int team2_tricks;
 	int trump_selecting_player;
 	int trump_selecting_team;
+	int deal_number;
 	int team1_points = 0;
 	int team2_points = 0;
 	int draw = 0;
 	char trump[10];
 	char leading_suit[9];
+	FILE *omi_game_log;
 	srand(time(NULL));
 	do
 	{
 		options = main_menu();
 		if(options == 1)
 		{
+			omi_game_log = fopen("omi_game_log.txt","a");
+			if(omi_game_log == NULL)
+			{
+				printf("\n ERROR !! opening OMI game log file \n");
+				continue;
+			}
+			fprintf(omi_game_log,"\n.........................\n");
+			fprintf(omi_game_log,  " NEW OMI GAME STARTED !!\n");
+			fflush(omi_game_log);
 			printf("\n   Lets Start The Game !!   \n");
 			trump_selecting_player = 1 ;
+			deal_number = 1 ;
 			while(team1_points < 10 && team2_points < 10)
 			{
-
-			
+				fprintf(omi_game_log,"\n........................\n");
+				fprintf(omi_game_log,"     DEAL NO : %d\n",deal_number);
 				initializing_card_deck(deck);
 		
 				shuffling_card_deck(deck);
@@ -75,12 +87,23 @@ int main(void)
 					printf("\n Player %d selected %s as the trump\n",trump_selecting_player,trump);
 
 				}
+				fprintf(omi_game_log,"Trump selecting player : Player %d\n",trump_selecting_player);
+				fprintf(omi_game_log,"Trump selecting team   : Team %d\n",trump_selecting_team);
+				fprintf(omi_game_log,"Selected trump : %s\n",trump);
+				fflush(omi_game_log);
 		
 				distributing_remaining_card(deck,player);
 		
 				printf("\n      total cards in your hand     \n");
 		
 				card_remain = 8;
+
+				storing_player3_cards(player,card_remain);
+				if(reading_player3_cards(player,card_remain) == 1)
+				{
+					printf("\n Player3 card is read from file !!\n");
+				}
+
 		
 				leading_player = trump_selecting_player;
 		
@@ -91,13 +114,16 @@ int main(void)
 		
 			while(card_remain > 0)
 			{
-				printf("\n........................................\n");
-				printf(".             TRICKS %d OF 8            .   \n", 9 - card_remain);
-				printf(".             TRUMP : %s           .   \n", trump);
-				printf("........................................\n");
+
+				fprintf(omi_game_log,"     TRICKS %d OF 8\n", 9 - card_remain);
+
+				printf("\n........................\n");
+				printf("     TRICKS %d OF 8 \n",9 - card_remain);
+				printf("     TRUMP : %s\n", trump);
 				highest_trump_value = 0;
                                 winning_players_number = 0;
 				current_player = leading_player;
+				fprintf(omi_game_log,"Leading Player : Player %d\n",leading_player);
 
 
 				for(int round=0;round<4;round++)
@@ -111,6 +137,7 @@ int main(void)
 			                        do
 						{
 							select = player1_card_selection(player,card_remain);
+                                                        
 
 							if(round == 0)
 							{
@@ -157,11 +184,16 @@ int main(void)
 						printf("\n Player 4 played : %s %s \n",played_card[3].suit,played_card[3].rank);
 			                	player4_card_remove_after_selection(player,select,card_remain);
 					}
+
+					fprintf(omi_game_log,"Player %d played : %s %s\n",current_player,played_card[current_player - 1].suit,played_card[current_player - 1].rank);
+
 					if (round == 0)
 					{
 						strcpy(leading_suit,played_card[current_player - 1].suit);
 						printf("\n Leading suit is : %s\n",leading_suit);
+						fprintf(omi_game_log,"Leading suit : %s\n",leading_suit);
 					}
+					fflush(omi_game_log);
 					current_player = current_player + 1;
 					if(current_player > 4 )
 					{
@@ -211,6 +243,7 @@ int main(void)
 				}
 				printf("\nLeading suit:  %s\n",leading_suit);
 			        printf("\n Player %d wins the trick\n",winning_players_number);
+				fprintf(omi_game_log,"\n Player %d wins the trick\n",winning_players_number);
 				if(winning_players_number == 1 || winning_players_number == 3)
 				{
 					team1_tricks = team1_tricks + 1 ;
@@ -221,15 +254,22 @@ int main(void)
 				}
 				printf("\n Team 1 tricks : %d\n",team1_tricks);
 				printf("\n Team 2 tricks : %d\n",team2_tricks);
+				fprintf(omi_game_log,"Team 1 tricks : %d\n",team1_tricks);
+				fprintf(omi_game_log,"Team 2 tricks : %d\n",team2_tricks);
+				fflush(omi_game_log);
                                 leading_player = winning_players_number;
 	              		card_remain = card_remain - 1;
 			        }
 	        printf("\n    FINAL DEAL POINTS    \n");
 		printf("Team 1 tricks : %d\n",team1_tricks);
 		printf("Team 2 tricks : %d\n",team2_tricks);
+		fprintf(omi_game_log,"\n     FINAL DEAL POINTS\n");
+		fprintf(omi_game_log,"Team 1 tricks : %d\n",team1_tricks);
+		fprintf(omi_game_log,"Team 2 tricks : %d\n",team2_tricks);
 		if(team1_tricks > team2_tricks)
 		{
 			printf("\n TEAM ONE WINS THE DEAL !!!\n");
+			fprintf(omi_game_log,"\n TEAM ONE WINS THE DEAL !!!\n");
 			if(draw == 1)
 			{
 				team1_points = team1_points + 2 ;
@@ -247,6 +287,7 @@ int main(void)
 		else if(team2_tricks > team1_tricks)
 		{
 			printf("\n TEAM TWO WINS THE DEAL !!!\n");
+			fprintf(omi_game_log,"\n TEAM TWO WINS THE DEAL !!!\n");
 			if(draw == 1)
 			{
 				team2_points = team2_points + 2 ;
@@ -263,13 +304,19 @@ int main(void)
 		}
 		else
 		{
-			printf("\n THE DEAL IS A DRAW \n");
+			printf("\n THE DEAL IS A DRAW !!! \n");
 			draw = 1 ;
-			printf("\n The winner of the next deal receives 2 points. \n");
+			printf("\n Winner of next deal gets 2 points. \n");
+			fprintf(omi_game_log,"\n THE DEAL IS A DRAW !!! \n");
+			fprintf(omi_game_log,"\n Winner of next deal gets 2 points. \n");
 		}
 		printf("\n     GAME SCORES    \n");
 		printf("Team 1 points : %d\n",team1_points);
 		printf("Team 2 points : %d\n",team2_points);
+		fprintf(omi_game_log,"\n     GAME SCORES    \n");
+		fprintf(omi_game_log,"Team 1 Points : %d\n",team1_points);
+		fprintf(omi_game_log,"Team 2 Points : %d\n",team2_points);
+		fflush(omi_game_log);
 
 		trump_selecting_player = trump_selecting_player + 1 ;
 	        if(trump_selecting_player > 4)
@@ -277,23 +324,30 @@ int main(void)
 			trump_selecting_player = 1 ;
 
 		}
-
+		deal_number = deal_number + 1;
 		}
-	
+	        fprintf(omi_game_log,"\n.........................\n");
+		fprintf(omi_game_log," FINAL GAME PLAY POINTS\n");
+		fprintf(omi_game_log,"\nTeam 1 Final Points : %d\n",team1_points);
+		fprintf(omi_game_log,"\nTeam 2 Final Points : %d\n",team2_points);
 		if(team1_points >= 10)
 		{
-			printf("\n TEAM ONE IS THE WINNER \n");
+			printf("\n TEAM 1 IS THE WINNER !!!\n");
+			fprintf(omi_game_log,"\n TEAM 1 IS THE WINNER !!!\n");
 			team1_points = 0;
 			team2_points = 0;
 			draw = 0;
 		}
 		else if (team2_points >= 10)
 		{
-			printf("\n TEAM TWO IS THE WINNER \n");
+			printf("\n TEAM 2 IS THE WINNER !!! \n");
+			fprintf(omi_game_log,"\n TEAM 2 IS THE WINNER !!!\n");
 			team1_points = 0;
 			team2_points = 0;
 			draw = 0;
 		}
+		fprintf(omi_game_log,"\n !! END OF OMI GAME !!  \n");
+		fclose(omi_game_log);
 		}
 		else if(options == 2 )
 		{
