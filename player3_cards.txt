@@ -1,8 +1,7 @@
-Diamonds Queen
-Hearts King
-Clubs Jack
-Clubs Ace
 Diamonds Seven
-Diamonds Ace
-Spades King
-Hearts Ten
+Diamonds Queen
+Diamonds Nine
+Diamonds Jack
+Spades Ten
+Spades Eight
+Diamonds King

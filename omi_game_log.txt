@@ -824,3 +824,761 @@ Player 2 played : Hearts Queen
 Leading suit : Hearts
 Player 3 played : Hearts King
 Player 4 played : Hearts Ace
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Diamonds Eight
+Leading suit : Diamonds
+Player 2 played : Diamonds Nine
+Player 3 played : Diamonds Jack
+Player 4 played : Hearts Seven
+
+ Player 4 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 4
+Player 4 played : Clubs King
+Leading suit : Clubs
+Player 1 played : Clubs Seven
+Player 2 played : Clubs Ace
+Player 3 played : Clubs Jack
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 2
+     TRICKS 3 OF 8
+Leading Player : Player 2
+Player 2 played : Hearts Ten
+Leading suit : Hearts
+Player 3 played : Hearts Ace
+Player 4 played : Hearts Queen
+Player 1 played : Hearts Nine
+
+ Player 3 wins the trick
+Team 1 tricks : 1
+Team 2 tricks : 2
+     TRICKS 4 OF 8
+Leading Player : Player 3
+Player 3 played : Spades Eight
+Leading suit : Spades
+Player 4 played : Spades Jack
+Player 1 played : Spades Seven
+Player 2 played : Diamonds Ten
+
+ Player 4 wins the trick
+Team 1 tricks : 1
+Team 2 tricks : 3
+     TRICKS 5 OF 8
+Leading Player : Player 4
+Player 4 played : Clubs Queen
+Leading suit : Clubs
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Diamonds Ace
+Leading suit : Diamonds
+Player 2 played : Diamonds Eight
+Player 3 played : Diamonds Queen
+Player 4 played : Diamonds Nine
+
+ Player 1 wins the trick
+Team 1 tricks : 1
+Team 2 tricks : 0
+     TRICKS 2 OF 8
+Leading Player : Player 1
+Player 1 played : Clubs King
+Leading suit : Clubs
+Player 2 played : Clubs Eight
+Player 3 played : Clubs Jack
+Player 4 played : Clubs Ace
+
+ Player 4 wins the trick
+Team 1 tricks : 1
+Team 2 tricks : 1
+     TRICKS 3 OF 8
+Leading Player : Player 4
+Player 4 played : Hearts Eight
+Leading suit : Hearts
+Player 1 played : Hearts King
+Player 2 played : Hearts Jack
+Player 3 played : Hearts Ten
+
+ Player 1 wins the trick
+Team 1 tricks : 2
+Team 2 tricks : 1
+     TRICKS 4 OF 8
+Leading Player : Player 1
+Player 1 played : Hearts Ace
+Leading suit : Hearts
+Player 2 played : Clubs Ten
+Player 3 played : Hearts Nine
+Player 4 played : Hearts Seven
+
+ Player 1 wins the trick
+Team 1 tricks : 3
+Team 2 tricks : 1
+     TRICKS 5 OF 8
+Leading Player : Player 1
+Player 1 played : Hearts Queen
+Leading suit : Hearts
+Player 2 played : Spades Jack
+Player 3 played : Clubs Seven
+Player 4 played : Spades Ace
+
+ Player 1 wins the trick
+Team 1 tricks : 4
+Team 2 tricks : 1
+     TRICKS 6 OF 8
+Leading Player : Player 1
+Player 1 played : Spades Queen
+Leading suit : Spades
+Player 2 played : Spades Nine
+Player 3 played : Spades Seven
+Player 4 played : Spades King
+
+ Player 4 wins the trick
+Team 1 tricks : 4
+Team 2 tricks : 2
+     TRICKS 7 OF 8
+Leading Player : Player 4
+Player 4 played : Spades Eight
+Leading suit : Spades
+Player 1 played : Clubs Queen
+Player 2 played : Clubs Nine
+Player 3 played : Diamonds Seven
+
+ Player 4 wins the trick
+Team 1 tricks : 4
+Team 2 tricks : 3
+     TRICKS 8 OF 8
+Leading Player : Player 4
+Player 4 played : Spades Ten
+Leading suit : Spades
+Player 1 played : Diamonds Ten
+Player 2 played : Diamonds Jack
+Player 3 played : Diamonds King
+
+ Player 4 wins the trick
+Team 1 tricks : 4
+Team 2 tricks : 4
+
+     FINAL DEAL POINTS
+Team 1 tricks : 4
+Team 2 tricks : 4
+
+ THE DEAL IS A DRAW !!! 
+
+ Winner of next deal gets 2 points. 
+
+     GAME SCORES    
+Team 1 Points : 0
+Team 2 Points : 0
+
+........................
+     DEAL NO : 2
+Trump selecting player : Player 2
+Trump selecting team   : Team 2
+Selected trump : Spades
+     TRICKS 1 OF 8
+Leading Player : Player 2
+Player 2 played : Spades Ace
+Leading suit : Spades
+Player 3 played : Spades King
+Player 4 played : Spades Ten
+Player 1 played : Spades Jack
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 2
+Player 2 played : Diamonds Eight
+Leading suit : Diamonds
+Player 3 played : Diamonds Queen
+Player 4 played : Diamonds King
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Hearts Ten
+Leading suit : Hearts
+Player 2 played : Hearts Seven
+Player 3 played : Hearts Queen
+Player 4 played : Hearts Ace
+
+ Player 4 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 4
+Player 4 played : Hearts Eight
+Leading suit : Hearts
+Player 1 played : Hearts Jack
+Player 2 played : Clubs Ace
+Player 3 played : Hearts Nine
+
+ Player 1 wins the trick
+Team 1 tricks : 1
+Team 2 tricks : 1
+     TRICKS 3 OF 8
+Leading Player : Player 1
+Player 1 played : Spades Eight
+Leading suit : Spades
+Player 2 played : Spades Ace
+Player 3 played : Spades Jack
+Player 4 played : Spades Queen
+
+ Player 2 wins the trick
+Team 1 tricks : 1
+Team 2 tricks : 2
+     TRICKS 4 OF 8
+Leading Player : Player 2
+Player 2 played : Diamonds King
+Leading suit : Diamonds
+Player 3 played : Diamonds Ace
+Player 4 played : Diamonds Nine
+Player 1 played : Diamonds Jack
+
+ Player 3 wins the trick
+Team 1 tricks : 2
+Team 2 tricks : 2
+     TRICKS 5 OF 8
+Leading Player : Player 3
+Player 3 played : Clubs Queen
+Leading suit : Clubs
+Player 4 played : Clubs Seven
+Player 1 played : Diamonds Seven
+Player 2 played : Clubs King
+
+ Player 2 wins the trick
+Team 1 tricks : 2
+Team 2 tricks : 3
+     TRICKS 6 OF 8
+Leading Player : Player 2
+Player 2 played : Clubs Nine
+Leading suit : Clubs
+Player 3 played : Clubs Eight
+Player 4 played : Clubs Ten
+Player 1 played : Spades King
+
+ Player 4 wins the trick
+Team 1 tricks : 2
+Team 2 tricks : 4
+     TRICKS 7 OF 8
+Leading Player : Player 4
+Player 4 played : Hearts King
+Leading suit : Hearts
+Player 1 played : Diamonds Queen
+Player 2 played : Clubs Jack
+Player 3 played : Spades Ten
+
+ Player 4 wins the trick
+Team 1 tricks : 2
+Team 2 tricks : 5
+     TRICKS 8 OF 8
+Leading Player : Player 4
+Player 4 played : Diamonds Ten
+Leading suit : Diamonds
+Player 1 played : Spades Seven
+Player 2 played : Spades Nine
+Player 3 played : Diamonds Eight
+
+ Player 4 wins the trick
+Team 1 tricks : 2
+Team 2 tricks : 6
+
+     FINAL DEAL POINTS
+Team 1 tricks : 2
+Team 2 tricks : 6
+
+ TEAM TWO WINS THE DEAL !!!
+
+     GAME SCORES    
+Team 1 Points : 0
+Team 2 Points : 2
+
+........................
+     DEAL NO : 2
+Trump selecting player : Player 2
+Trump selecting team   : Team 2
+Selected trump : Clubs
+     TRICKS 1 OF 8
+Leading Player : Player 2
+Player 2 played : Hearts Ten
+Leading suit : Hearts
+Player 3 played : Hearts Ace
+Player 4 played : Diamonds Seven
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Diamonds Jack
+Leading suit : Diamonds
+Player 2 played : Diamonds Queen
+Player 3 played : Diamonds Nine
+Player 4 played : Diamonds King
+
+ Player 4 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 4
+Player 4 played : Hearts Ten
+Leading suit : Hearts
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Hearts Seven
+Leading suit : Hearts
+Player 2 played : Hearts Nine
+Player 3 played : Hearts Eight
+Player 4 played : Hearts Ten
+
+ Player 4 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 4
+Player 4 played : Clubs Seven
+Leading suit : Clubs
+Player 1 played : Clubs King
+Player 2 played : Clubs Ace
+Player 3 played : Clubs Jack
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 2
+     TRICKS 3 OF 8
+Leading Player : Player 2
+Player 2 played : Spades Nine
+Leading suit : Spades
+Player 3 played : Spades Queen
+Player 4 played : Spades Ace
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Diamonds Nine
+Leading suit : Diamonds
+Player 2 played : Diamonds Ace
+Player 3 played : Diamonds Eight
+Player 4 played : Diamonds Ten
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 2
+Player 2 played : Hearts Ace
+Leading suit : Hearts
+Player 3 played : Hearts Seven
+Player 4 played : Hearts Eight
+Player 1 played : Spades Queen
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 2
+     TRICKS 3 OF 8
+Leading Player : Player 2
+Player 2 played : Clubs Ace
+Leading suit : Clubs
+Player 3 played : Clubs Seven
+Player 4 played : Clubs Jack
+Player 1 played : Clubs King
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 3
+     TRICKS 4 OF 8
+Leading Player : Player 2
+Player 2 played : Hearts Queen
+Leading suit : Hearts
+Player 3 played : Hearts Nine
+Player 4 played : Hearts King
+Player 1 played : Clubs Eight
+
+ Player 4 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 4
+     TRICKS 5 OF 8
+Leading Player : Player 4
+Player 4 played : Diamonds King
+Leading suit : Diamonds
+Player 1 played : Spades Ace
+Player 2 played : Diamonds Seven
+Player 3 played : Diamonds Jack
+
+ Player 4 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 5
+     TRICKS 6 OF 8
+Leading Player : Player 4
+Player 4 played : Spades King
+Leading suit : Spades
+Player 1 played : Spades Ten
+Player 2 played : Spades Seven
+Player 3 played : Spades Jack
+
+ Player 4 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 6
+     TRICKS 7 OF 8
+Leading Player : Player 4
+Player 4 played : Diamonds Queen
+Leading suit : Diamonds
+Player 1 played : Clubs Queen
+Player 2 played : Clubs Nine
+Player 3 played : Hearts Ten
+
+ Player 3 wins the trick
+Team 1 tricks : 1
+Team 2 tricks : 6
+     TRICKS 8 OF 8
+Leading Player : Player 3
+Player 3 played : Hearts Jack
+Leading suit : Hearts
+Player 4 played : Spades Eight
+Player 1 played : Spades Nine
+Player 2 played : Clubs Ten
+
+ Player 3 wins the trick
+Team 1 tricks : 2
+Team 2 tricks : 6
+
+     FINAL DEAL POINTS
+Team 1 tricks : 2
+Team 2 tricks : 6
+
+ TEAM TWO WINS THE DEAL !!!
+
+     GAME SCORES    
+Team 1 Points : 0
+Team 2 Points : 2
+
+........................
+     DEAL NO : 2
+Trump selecting player : Player 2
+Trump selecting team   : Team 2
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 2
+Player 2 played : Clubs King
+Leading suit : Clubs
+Player 3 played : Clubs Eight
+Player 4 played : Clubs Nine
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Clubs Queen
+Leading suit : Clubs
+Player 2 played : Clubs King
+Player 3 played : Clubs Ace
+Player 4 played : Clubs Seven
+
+ Player 3 wins the trick
+Team 1 tricks : 1
+Team 2 tricks : 0
+     TRICKS 2 OF 8
+Leading Player : Player 3
+Player 3 played : Diamonds King
+Leading suit : Diamonds
+Player 4 played : Diamonds Jack
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Clubs Nine
+Leading suit : Clubs
+Player 2 played : Clubs Jack
+Player 3 played : Clubs Seven
+Player 4 played : Clubs Eight
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 2
+Player 2 played : Clubs Ace
+Leading suit : Clubs
+Player 3 played : Clubs Ten
+Player 4 played : Diamonds Eight
+Player 1 played : Clubs King
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 2
+     TRICKS 3 OF 8
+Leading Player : Player 2
+Player 2 played : Diamonds Queen
+Leading suit : Diamonds
+Player 3 played : Diamonds King
+Player 4 played : Diamonds Ace
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Diamonds Ten
+Leading suit : Diamonds
+Player 2 played : Diamonds Eight
+Player 3 played : Diamonds Seven
+Player 4 played : Diamonds Queen
+
+ Player 4 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 4
+Player 4 played : Diamonds Ace
+Leading suit : Diamonds
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Diamonds Jack
+Leading suit : Diamonds
+Player 2 played : Diamonds King
+Player 3 played : Diamonds Queen
+Player 4 played : Diamonds Nine
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 2
+Player 2 played : Hearts Ace
+Leading suit : Hearts
+Player 3 played : Hearts Nine
+Player 4 played : Clubs Seven
+
+.........................
+ NEW OMI GAME STARTED !!
+
+........................
+     DEAL NO : 1
+Trump selecting player : Player 1
+Trump selecting team   : Team 1
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 1
+Player 1 played : Hearts Nine
+Leading suit : Hearts
+Player 2 played : Hearts King
+Player 3 played : Hearts Queen
+Player 4 played : Hearts Eight
+
+ Player 2 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 1
+     TRICKS 2 OF 8
+Leading Player : Player 2
+Player 2 played : Clubs King
+Leading suit : Clubs
+Player 3 played : Clubs Ace
+Player 4 played : Hearts Ace
+Player 1 played : Clubs Eight
+
+ Player 4 wins the trick
+Team 1 tricks : 0
+Team 2 tricks : 2
+     TRICKS 3 OF 8
+Leading Player : Player 4
+Player 4 played : Diamonds Jack
+Leading suit : Diamonds
+Player 1 played : Diamonds Queen
+Player 2 played : Diamonds Eight
+Player 3 played : Diamonds King
+
+ Player 3 wins the trick
+Team 1 tricks : 1
+Team 2 tricks : 2
+     TRICKS 4 OF 8
+Leading Player : Player 3
+Player 3 played : Clubs Queen
+Leading suit : Clubs
+Player 4 played : Spades Seven
+Player 1 played : Diamonds Ace
+Player 2 played : Clubs Seven
+
+ Player 3 wins the trick
+Team 1 tricks : 2
+Team 2 tricks : 2
+     TRICKS 5 OF 8
+Leading Player : Player 3
+Player 3 played : Clubs Jack
+Leading suit : Clubs
+Player 4 played : Diamonds Seven
+Player 1 played : Hearts Ten
+Player 2 played : Clubs Nine
+
+ Player 1 wins the trick
+Team 1 tricks : 3
+Team 2 tricks : 2
+     TRICKS 6 OF 8
+Leading Player : Player 1
+Player 1 played : Spades King
+Leading suit : Spades
+Player 2 played : Spades Queen
+Player 3 played : Spades Eight
+Player 4 played : Spades Ten
+
+ Player 1 wins the trick
+Team 1 tricks : 4
+Team 2 tricks : 2
+     TRICKS 7 OF 8
+Leading Player : Player 1
+Player 1 played : Spades Ace
+Leading suit : Spades
+Player 2 played : Hearts Seven
+Player 3 played : Spades Nine
+Player 4 played : Diamonds Nine
+
+ Player 2 wins the trick
+Team 1 tricks : 4
+Team 2 tricks : 3
+     TRICKS 8 OF 8
+Leading Player : Player 2
+Player 2 played : Clubs Ten
+Leading suit : Clubs
+Player 3 played : Spades Jack
+Player 4 played : Diamonds Ten
+Player 1 played : Hearts Jack
+
+ Player 1 wins the trick
+Team 1 tricks : 5
+Team 2 tricks : 3
+
+     FINAL DEAL POINTS
+Team 1 tricks : 5
+Team 2 tricks : 3
+
+ TEAM ONE WINS THE DEAL !!!
+
+     GAME SCORES    
+Team 1 Points : 1
+Team 2 Points : 0
+
+........................
+     DEAL NO : 2
+Trump selecting player : Player 2
+Trump selecting team   : Team 2
+Selected trump : Hearts
+     TRICKS 1 OF 8
+Leading Player : Player 2
+Player 2 played : Hearts Jack
+Leading suit : Hearts
+Player 3 played : Hearts King
+Player 4 played : Hearts Seven
+
+.........................
+ NEW OMI GAME STARTED !!

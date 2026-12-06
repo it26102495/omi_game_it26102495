@@ -2,28 +2,10 @@
 #include<string.h>
 #include<stdlib.h>
 #include "player2.h"
-
-
-void display_player2_first_four_card(card player[4][8])
+void  player2_card_remove_after_selection(card player[4][8],int select,int card_remain)//this fun is used to remove the played card from player2 hand.
 {
 	int i;
-	for(i=0;i<4;i++)
-	{
-		printf("%d. %s %s\n" ,i+1, player[1][i].suit,player[1][i].rank);
-	}
-}
-void display_player2_card(card player[4][8],int card_remain)
-{
-	int i;
-	for(i=0;i < card_remain;i++)
-	{
-		printf("%d. %s %s\n",i+1, player[1][i].suit,player[1][i].rank);
-	}
-}
-void  player2_card_remove_after_selection(card player[4][8],int select,int card_remain)
-{
-	int i;
-	for(i=select-1;i < card_remain-1;i++)
+	for(i=select-1;i < card_remain-1;i++) // move the remaining cards to fill the removed card position
 	{
 		player[1][i] = player[1][i+1];
 	}
